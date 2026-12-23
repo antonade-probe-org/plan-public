@@ -1,0 +1,7 @@
+name: Notes
+description: Prints the version of the notes tool
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/notes_action/main.py"
